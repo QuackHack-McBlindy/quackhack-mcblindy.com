@@ -1348,7 +1348,7 @@ footer { padding: 26px 0 34px; border-top: 1px solid var(--line); }
     &#39;&#39;
       &lt;p class=&quot;big-quote&quot;&gt;${section.content}&lt;/p&gt;
       ${optionalString (section.author or null != null)
-        &#39;&#39;&lt;p class=&quot;big-quote-cite&quot;&gt;— ${esc section.author}&lt;/p&gt;&#39;&#39;}
+        &#39;&#39;&lt;p class=&quot;big-quote-cite&quot;&gt;- ${esc section.author}&lt;/p&gt;&#39;&#39;}
     &#39;&#39;;
 
   renderCrossLinks = links: &#39;&#39;
@@ -2981,7 +2981,7 @@ in {
       default = null;
       description = &#39;&#39;
         Full override for posts.json. When set, blog.posts is used ONLY for
-        page generation — this list is emitted verbatim as posts.json.
+        page generation - this list is emitted verbatim as posts.json.
       &#39;&#39;;
     };
 

@@ -193,7 +193,7 @@
   <published>2026-11-09T00:00:00Z</published>
   <updated>2026-11-09T00:00:00Z</updated>
 
-  <summary type="text">Every other Tor setup asks you to point something at something. This one asks you to type hide — Firejail, nftables, and a NetworkManager bridge.</summary>
+  <summary type="text">Every other Tor setup asks you to point something at something. This one asks you to type hide - Firejail, nftables, and a NetworkManager bridge.</summary>
 
   <category term="tor"/>
 
